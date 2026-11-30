@@ -1,0 +1,15 @@
+Step,Description,AffectedRecords
+Duplicate Removal,Removed duplicate employee IDs,10
+Category Standardization,"Standardized department, gender, education, attrition and job roles",30
+Invalid Age,Replaced invalid ages with missing values,2
+Invalid Salary,Replaced invalid salaries with missing values,1
+Invalid Performance,Replaced invalid performance ratings,1
+Invalid Satisfaction,Replaced invalid satisfaction scores,1
+Date Correction,Parsed dates and estimated invalid dates using recorded tenure,1
+Missing Value Imputation,Filled missing Age using median,12
+Missing Value Imputation,Filled missing MonthlyIncome using median,11
+Missing Value Imputation,Filled missing JobSatisfaction using median,11
+Missing Value Imputation,Filled missing PerformanceRating using median,1
+Missing Value Imputation,Filled missing Gender using mode,10
+Missing Value Imputation,Filled missing Education using mode,10
+Missing Value Imputation,Filled missing Department using mode,0

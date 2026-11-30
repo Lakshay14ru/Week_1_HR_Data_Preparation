@@ -1,0 +1,20 @@
+Test,Description,Status
+Record Count,Dataset must contain 500 employees,PASS
+Column Count,Dataset must contain 12 columns,PASS
+Unique Employee IDs,Every employee must have a unique ID,PASS
+Missing Values,No missing values should remain,PASS
+Duplicate Records,No duplicate rows should remain,PASS
+Age Data Type,Age must be stored as integer,PASS
+Salary Data Type,Monthly income must be integer,PASS
+Joining Date Data Type,Joining date must use datetime format,PASS
+Valid Age,Age must be between 18 and 65,PASS
+Valid Salary,Monthly income must be positive,PASS
+Performance Rating,Rating must be between 1 and 5,PASS
+Job Satisfaction,Satisfaction must be between 1 and 5,PASS
+Company Experience,Tenure must be between 0 and 40 years,PASS
+Joining Date Range,Joining date cannot be after reference date,PASS
+Department Categories,Only approved departments are allowed,PASS
+Gender Categories,Gender values must be standardized,PASS
+Education Categories,Education values must be standardized,PASS
+Attrition Categories,Attrition must contain Yes or No,PASS
+Job Role Consistency,Job roles must match their departments,PASS
